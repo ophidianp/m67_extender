@@ -142,7 +142,7 @@
         "max_error": 0.005,
         "min_clearance": 0.0,
         "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.5,
+        "min_copper_edge_clearance": 0.1,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
         "min_hole_to_hole": 0.25,
@@ -529,7 +529,7 @@
       "idf": "",
       "netlist": "",
       "plot": "",
-      "specctra_dsn": "",
+      "specctra_dsn": "../../../../Downloads/m67_extender.dsn",
       "step": "",
       "vrml": ""
     },
@@ -665,7 +665,7 @@
         "uuid": "595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
       }
     ],
-    "used_designators": "J1,P1,R2",
+    "used_designators": "#PWR38-41,H1-5,J1,P1,R2-4",
     "variants": []
   },
   "sheets": [
