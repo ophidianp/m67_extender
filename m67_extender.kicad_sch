@@ -5,6 +5,162 @@
 	(uuid "595cdb5f-7ef7-4073-93ba-c089ad8c19ec")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Device:C_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.254 1.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Small"
+				(at 0.254 -2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor, small symbol"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "capacitor cap"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Small_0_1"
+				(polyline
+					(pts
+						(xy -1.524 0.508) (xy 1.524 0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -1944,6 +2100,10 @@
 		(uuid "9643656a-ce50-49f7-adb8-9ced15f8412a")
 	)
 	(no_connect
+		(at 279.4 73.66)
+		(uuid "a31d4881-41e8-41db-bcdc-cb8685f57ea1")
+	)
+	(no_connect
 		(at 129.54 63.5)
 		(uuid "b917dec3-d284-4744-a5be-61e1737b9f50")
 	)
@@ -1960,6 +2120,16 @@
 			(type default)
 		)
 		(uuid "0039cd54-61c3-4750-ac1a-6ff58dc6d6d3")
+	)
+	(wire
+		(pts
+			(xy 179.07 26.67) (xy 179.07 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00c06d71-326a-4c93-98e0-5f204e0c7286")
 	)
 	(wire
 		(pts
@@ -2053,6 +2223,26 @@
 	)
 	(wire
 		(pts
+			(xy 148.59 20.32) (xy 148.59 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12d5ea96-7d7f-4953-96bc-4f96273bf4a1")
+	)
+	(wire
+		(pts
+			(xy 153.67 20.32) (xy 153.67 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13c01b34-3df7-4375-b3b4-e51ec6b61071")
+	)
+	(wire
+		(pts
 			(xy 243.84 73.66) (xy 246.38 73.66)
 		)
 		(stroke
@@ -2070,6 +2260,16 @@
 			(type default)
 		)
 		(uuid "1af8e70d-36b9-4fb1-abe9-1f0e66cd6b7b")
+	)
+	(wire
+		(pts
+			(xy 194.31 26.67) (xy 194.31 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c115882-ea25-40ce-b1e6-a51b3e4ca71d")
 	)
 	(wire
 		(pts
@@ -2123,6 +2323,16 @@
 	)
 	(wire
 		(pts
+			(xy 173.99 26.67) (xy 173.99 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2532115c-8a87-42ea-9c0f-13083cc67ddd")
+	)
+	(wire
+		(pts
 			(xy 72.39 95.25) (xy 72.39 109.22)
 		)
 		(stroke
@@ -2170,6 +2380,26 @@
 			(type default)
 		)
 		(uuid "2c3a508d-e5cb-4882-b0a4-0f2d5637927a")
+	)
+	(wire
+		(pts
+			(xy 133.35 20.32) (xy 133.35 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d4ed34e-276e-4e4f-b905-de7631e98466")
+	)
+	(wire
+		(pts
+			(xy 163.83 26.67) (xy 163.83 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2efc5d6e-7346-4a32-9795-d8d88ea0f33f")
 	)
 	(wire
 		(pts
@@ -2243,6 +2473,16 @@
 	)
 	(wire
 		(pts
+			(xy 194.31 20.32) (xy 194.31 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d3bb9d6-21a6-47ba-af47-6c033c038438")
+	)
+	(wire
+		(pts
 			(xy 271.78 81.28) (xy 254 81.28)
 		)
 		(stroke
@@ -2273,6 +2513,16 @@
 	)
 	(wire
 		(pts
+			(xy 128.27 20.32) (xy 128.27 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42b655d8-3a0a-4bb1-be2f-ee8e5592ba77")
+	)
+	(wire
+		(pts
 			(xy 59.69 34.29) (xy 96.52 34.29)
 		)
 		(stroke
@@ -2283,6 +2533,16 @@
 	)
 	(wire
 		(pts
+			(xy 158.75 26.67) (xy 158.75 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43d652c9-9e64-4415-9acb-12315c8c08c1")
+	)
+	(wire
+		(pts
 			(xy 218.44 57.15) (xy 200.66 57.15)
 		)
 		(stroke
@@ -2290,6 +2550,16 @@
 			(type default)
 		)
 		(uuid "48402b8d-64ec-48c3-a95b-4eabd6a57bfc")
+	)
+	(wire
+		(pts
+			(xy 143.51 26.67) (xy 143.51 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a4a6c8a-9175-49f2-b06f-ad78cad2bab3")
 	)
 	(wire
 		(pts
@@ -2310,6 +2580,16 @@
 			(type default)
 		)
 		(uuid "4fec8c93-b6bb-4775-98fb-6d981fc41611")
+	)
+	(wire
+		(pts
+			(xy 163.83 20.32) (xy 163.83 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4feec2d6-bb5f-47e6-bfed-56b79864f62f")
 	)
 	(wire
 		(pts
@@ -2353,6 +2633,16 @@
 	)
 	(wire
 		(pts
+			(xy 184.15 20.32) (xy 184.15 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5623fe3c-3ae2-45b9-afa6-6431ce27ee29")
+	)
+	(wire
+		(pts
 			(xy 62.23 119.38) (xy 62.23 114.3)
 		)
 		(stroke
@@ -2370,6 +2660,16 @@
 			(type default)
 		)
 		(uuid "585370c3-ef94-43b9-83e9-405d91abc021")
+	)
+	(wire
+		(pts
+			(xy 168.91 20.32) (xy 168.91 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c6a2924-1b71-43f7-917d-9f05fcc0ba3d")
 	)
 	(wire
 		(pts
@@ -2423,6 +2723,16 @@
 	)
 	(wire
 		(pts
+			(xy 158.75 20.32) (xy 158.75 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "630b5722-fcc4-4038-a156-d2a69b039a0f")
+	)
+	(wire
+		(pts
 			(xy 72.39 119.38) (xy 72.39 130.81)
 		)
 		(stroke
@@ -2450,6 +2760,16 @@
 			(type default)
 		)
 		(uuid "65666024-71c4-45d6-b401-ea004cbd86da")
+	)
+	(wire
+		(pts
+			(xy 189.23 26.67) (xy 189.23 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65b755ac-3b67-4733-9412-3c4133d8ce7d")
 	)
 	(wire
 		(pts
@@ -2500,6 +2820,16 @@
 			(type default)
 		)
 		(uuid "6b7ea279-53b0-45a3-bc09-dee029bffaca")
+	)
+	(wire
+		(pts
+			(xy 143.51 20.32) (xy 143.51 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ceb94cd-6e87-4e51-94b3-44f5fe1e8a7d")
 	)
 	(wire
 		(pts
@@ -2590,6 +2920,26 @@
 			(type default)
 		)
 		(uuid "7b6b1cff-94f0-4a2b-9e8c-54c70111fcee")
+	)
+	(wire
+		(pts
+			(xy 138.43 26.67) (xy 138.43 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f6d2d1a-dc5b-477d-9243-420438608e8d")
+	)
+	(wire
+		(pts
+			(xy 168.91 26.67) (xy 168.91 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f881d42-b1f0-4ca4-a05c-fd8a822d19d1")
 	)
 	(wire
 		(pts
@@ -2783,6 +3133,16 @@
 	)
 	(wire
 		(pts
+			(xy 138.43 20.32) (xy 138.43 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a12fe893-c765-4691-8b75-362314746205")
+	)
+	(wire
+		(pts
 			(xy 72.39 46.99) (xy 72.39 62.23)
 		)
 		(stroke
@@ -2830,6 +3190,36 @@
 			(type default)
 		)
 		(uuid "ad452d36-c3e3-40bc-acf7-f66a6b457021")
+	)
+	(wire
+		(pts
+			(xy 153.67 26.67) (xy 153.67 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad9585f7-7f53-483f-8fb8-e2d96b952786")
+	)
+	(wire
+		(pts
+			(xy 173.99 20.32) (xy 173.99 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae0afb8c-4e65-41ef-af3e-9218bc9cafab")
+	)
+	(wire
+		(pts
+			(xy 179.07 20.32) (xy 179.07 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2dc1cc7-4fce-404f-92b0-91f3bb2f73ae")
 	)
 	(wire
 		(pts
@@ -2950,6 +3340,16 @@
 			(type default)
 		)
 		(uuid "cc5eb64e-42dc-498b-9afb-aefd48454f68")
+	)
+	(wire
+		(pts
+			(xy 184.15 26.67) (xy 184.15 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd84aa2e-229e-42ec-a49f-91ddf5c29acf")
 	)
 	(wire
 		(pts
@@ -3083,6 +3483,16 @@
 	)
 	(wire
 		(pts
+			(xy 148.59 26.67) (xy 148.59 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb9da174-4b87-4d9a-8de7-25ef42ef36bf")
+	)
+	(wire
+		(pts
 			(xy 72.39 142.24) (xy 72.39 156.21)
 		)
 		(stroke
@@ -3133,6 +3543,16 @@
 	)
 	(wire
 		(pts
+			(xy 128.27 26.67) (xy 128.27 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6f98d3e-9b3f-416c-ab2e-a9397bc1a4e5")
+	)
+	(wire
+		(pts
 			(xy 261.62 73.66) (xy 264.16 73.66)
 		)
 		(stroke
@@ -3173,6 +3593,26 @@
 	)
 	(wire
 		(pts
+			(xy 133.35 26.67) (xy 133.35 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd374f77-8695-407a-aeba-6d86ec1e30f6")
+	)
+	(wire
+		(pts
+			(xy 189.23 20.32) (xy 189.23 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "febe68b6-3d8c-4bc6-8efa-746a04459ec5")
+	)
+	(wire
+		(pts
 			(xy 190.5 49.53) (xy 193.04 49.53)
 		)
 		(stroke
@@ -3180,6 +3620,84 @@
 			(type default)
 		)
 		(uuid "ffd058b3-c00d-4dc0-840a-cb78b700acc1")
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 128.27 20.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "02778337-6441-4a9a-b90b-9128e82768d3")
+		(property "Reference" "#PWR03"
+			(at 128.27 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 128.27 15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 128.27 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 128.27 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7f2b756e-499b-4829-83c1-04b1007debad")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "LED:SK6812MINI-E")
@@ -3193,7 +3711,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "067ef318-dc2e-48e5-b78f-0b460b5dbccb")
-		(property "Reference" "D10"
+		(property "Reference" "D7"
 			(at 232.41 67.2398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3263,7 +3781,241 @@
 		(instances
 			(project "m67_extender"
 				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
-					(reference "D10")
+					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 148.59 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0bc1e257-096b-4b1f-a6f6-79ccb1a431b5")
+		(property "Reference" "#PWR013"
+			(at 148.59 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 148.59 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 148.59 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 148.59 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1a9e7cea-f8ef-4de2-ae54-b6f89320cca8")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 163.83 20.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "12379751-6966-44ce-8d55-21f020103f9d")
+		(property "Reference" "#PWR021"
+			(at 163.83 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 163.83 15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 163.83 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 163.83 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 163.83 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "99c0991b-5b98-4f49-abf8-e52afd29a4c0")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 138.43 20.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "15eb6a92-4995-478a-b806-4d905ea55b8a")
+		(property "Reference" "#PWR07"
+			(at 138.43 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 138.43 15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 138.43 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 138.43 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 138.43 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "693ff3c8-fd7a-4d00-907e-149c450842fd")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -3350,6 +4102,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 179.07 20.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2596e1bc-bf9d-4f52-afc9-7d3fcd41de82")
+		(property "Reference" "#PWR029"
+			(at 179.07 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 179.07 15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 179.07 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 179.07 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 179.07 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2455e4fe-687d-4c9e-8351-f3e151ab3ec6")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "#PWR029")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 138.43 74.93 270)
 		(unit 1)
@@ -3361,7 +4191,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "29665ab4-883d-4aa3-8533-d18c35108d76")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR09"
 			(at 132.08 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -3422,7 +4252,89 @@
 		(instances
 			(project "m67_extender"
 				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
-					(reference "#PWR03")
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 163.83 24.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "404e7813-63bb-45c8-8bc4-a6a51c1b3439")
+		(property "Reference" "C8"
+			(at 166.37 22.8599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nf"
+			(at 166.37 25.3999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 163.83 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 163.83 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 163.83 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2cf838e7-5d65-47fc-b693-9a33233125c7")
+		)
+		(pin "2"
+			(uuid "49578097-405d-468d-bf84-285092515593")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -3509,6 +4421,162 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 184.15 20.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "428536a2-d54f-4d4c-a3fe-588cf7fbcd37")
+		(property "Reference" "#PWR031"
+			(at 184.15 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 184.15 15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 184.15 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 184.15 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b92955d2-c390-472f-8c87-70e13aa4afe1")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "#PWR031")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 148.59 20.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "42dc798b-b433-4819-97f4-223dc45e2b84")
+		(property "Reference" "#PWR012"
+			(at 148.59 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 148.59 15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 148.59 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 148.59 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b189d141-8564-42c2-b0c0-5e5d76dda26c")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 67.31 142.24 0)
 		(unit 1)
@@ -3589,6 +4657,162 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 173.99 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "43219dd1-d88f-4561-a6cd-e25f5825a239")
+		(property "Reference" "#PWR028"
+			(at 173.99 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 173.99 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 173.99 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 173.99 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 173.99 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9fa8df8d-0098-412b-a495-577be0c41690")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 143.51 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4480dc7a-24d1-4933-9995-5a41fb3dc2e8")
+		(property "Reference" "#PWR011"
+			(at 143.51 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 143.51 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 143.51 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 143.51 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6dedfaae-e2d1-4ff0-9af6-61d84e58a13e")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "LED:SK6812MINI-E")
 		(at 236.22 73.66 0)
 		(unit 1)
@@ -3600,7 +4824,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "46385908-efab-42e7-95d3-1e9b0f325f42")
-		(property "Reference" "D11"
+		(property "Reference" "D9"
 			(at 250.19 67.2398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3670,7 +4894,85 @@
 		(instances
 			(project "m67_extender"
 				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
-					(reference "D11")
+					(reference "D9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 168.91 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4642b749-e0f6-4d89-9ee2-08b391dbe62a")
+		(property "Reference" "#PWR026"
+			(at 168.91 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 168.91 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 168.91 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "da30e674-3e82-479e-8e4a-a3f6cb624a6c")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -3980,6 +5282,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 153.67 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5314df44-0316-47e2-b584-bf6385a42d57")
+		(property "Reference" "#PWR016"
+			(at 153.67 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 153.67 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 153.67 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 153.67 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ebdfbcea-3027-4927-a6e7-47d67a756810")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "LED:SK6812MINI-E")
 		(at 200.66 73.66 0)
 		(unit 1)
@@ -3991,7 +5371,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5add7034-fc72-4c68-bef0-2a2ec237a6c7")
-		(property "Reference" "D9"
+		(property "Reference" "D5"
 			(at 214.63 67.2398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4061,7 +5441,89 @@
 		(instances
 			(project "m67_extender"
 				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
-					(reference "D9")
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 173.99 24.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "62af4991-5be9-4be9-a14d-be75ec1817f3")
+		(property "Reference" "C10"
+			(at 176.53 22.8599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nf"
+			(at 176.53 25.3999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 173.99 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 173.99 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 173.99 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "31a4a872-c039-4ff2-bfea-54a739de9dbb")
+		)
+		(pin "2"
+			(uuid "ad07e625-c015-4c9d-b033-10fb4071e9c0")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -4079,7 +5541,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6538d82f-41f5-46df-85c1-23113c69b45c")
-		(property "Reference" "ESC"
+		(property "Reference" "ESC1"
 			(at 67.31 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4141,7 +5603,7 @@
 		(instances
 			(project "m67_extender"
 				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
-					(reference "ESC")
+					(reference "ESC1")
 					(unit 1)
 				)
 			)
@@ -4227,6 +5689,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 189.23 20.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "75e7ebbf-2733-4c37-b4df-254f9ce846ce")
+		(property "Reference" "#PWR033"
+			(at 189.23 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 189.23 15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 189.23 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 189.23 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 189.23 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "de285615-0118-40c9-b677-9e1d0239e7e0")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "#PWR033")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "LED:SK6812MINI-E")
 		(at 254 73.66 0)
 		(unit 1)
@@ -4238,7 +5778,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "78b027ae-02fb-4d76-8f0b-89fcc114f03f")
-		(property "Reference" "D12"
+		(property "Reference" "D11"
 			(at 267.97 67.2398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4308,7 +5848,89 @@
 		(instances
 			(project "m67_extender"
 				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
-					(reference "D12")
+					(reference "D11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 138.43 24.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "792e2f9f-71c9-4209-8bfb-71284b400c6a")
+		(property "Reference" "C3"
+			(at 140.97 22.8599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nf"
+			(at 140.97 25.3999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 138.43 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 138.43 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 138.43 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1bdccc03-4486-4ba8-ad56-3bbc6dd5d880")
+		)
+		(pin "2"
+			(uuid "beb00600-1302-44a4-833d-d2d854e88b47")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -4326,7 +5948,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "79b4b61d-7b33-4e40-83f6-96c42ddf9fc2")
-		(property "Reference" "D6"
+		(property "Reference" "D10"
 			(at 267.97 43.1098 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4396,7 +6018,7 @@
 		(instances
 			(project "m67_extender"
 				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
-					(reference "D6")
+					(reference "D10")
 					(unit 1)
 				)
 			)
@@ -4414,7 +6036,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "79d8ffd8-2fc3-42eb-9012-b9fcfcd7e37d")
-		(property "Reference" "D5"
+		(property "Reference" "D8"
 			(at 250.19 43.1098 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4484,7 +6106,7 @@
 		(instances
 			(project "m67_extender"
 				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
-					(reference "D5")
+					(reference "D8")
 					(unit 1)
 				)
 			)
@@ -4502,7 +6124,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7c6118c2-095a-464a-a4a4-764bed1f28a8")
-		(property "Reference" "D8"
+		(property "Reference" "D3"
 			(at 196.85 67.2398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4572,7 +6194,7 @@
 		(instances
 			(project "m67_extender"
 				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
-					(reference "D8")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -4747,6 +6369,166 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 138.43 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8595d1a0-3f7b-49f2-843f-11a6bb108fde")
+		(property "Reference" "#PWR08"
+			(at 138.43 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 138.43 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 138.43 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 138.43 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 138.43 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9777a8ab-3cf4-4fe0-bbe3-d67303910c0a")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 148.59 24.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "867f92a1-34d6-46c2-83c5-c645e7a38374")
+		(property "Reference" "C5"
+			(at 151.13 22.8599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nf"
+			(at 151.13 25.3999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 148.59 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 148.59 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0092f8ad-2aed-451d-a661-bf91e68f1408")
+		)
+		(pin "2"
+			(uuid "6e40148a-b112-437f-bd2a-d65c025f2259")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 148.59 49.53 90)
 		(unit 1)
@@ -4907,6 +6689,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Small")
+		(at 189.23 24.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8d2c022d-80ec-4599-8459-362a59cff964")
+		(property "Reference" "C13"
+			(at 191.77 22.8599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nf"
+			(at 191.77 25.3999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 189.23 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 189.23 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 189.23 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f1dd4cd9-5017-41d9-bf48-1991b49670fd")
+		)
+		(pin "2"
+			(uuid "72447a45-a312-44d1-8f03-6d9cffa99f3f")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 83.82 189.23 0)
 		(unit 1)
@@ -4986,6 +6850,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 163.83 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8e4321fd-aaf3-4749-91c5-02e9a7a82cdc")
+		(property "Reference" "#PWR022"
+			(at 163.83 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 163.83 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 163.83 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 163.83 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 163.83 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e537cc91-ea18-4da5-9f0e-1172351ab82c")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 153.67 77.47 90)
 		(unit 1)
 		(body_style 1)
@@ -4996,7 +6938,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8e7f1572-0d26-4482-9963-1dcd03a9f656")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR017"
 			(at 160.02 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -5057,7 +6999,85 @@
 		(instances
 			(project "m67_extender"
 				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
-					(reference "#PWR04")
+					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 179.07 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8ecae526-b430-4c20-b43a-5778cbef447e")
+		(property "Reference" "#PWR030"
+			(at 179.07 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 179.07 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 179.07 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 179.07 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 179.07 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7e5d94cf-4ae8-40b3-b956-31d115165b62")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -5144,6 +7164,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 104.14 63.5 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "95204a9f-50fd-427d-8fe6-00455d360e3c")
+		(property "Reference" "#PWR037"
+			(at 107.95 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 100.33 63.4999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 104.14 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0268d7eb-f7bc-4dc5-9912-350e4794dfb0")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "#PWR037")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "LED:SK6812MINI-E")
 		(at 218.44 49.53 0)
 		(unit 1)
@@ -5155,7 +7254,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "95a93c0a-3966-4824-85d5-7a6313c8302e")
-		(property "Reference" "D4"
+		(property "Reference" "D6"
 			(at 232.41 43.1098 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5225,7 +7324,7 @@
 		(instances
 			(project "m67_extender"
 				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
-					(reference "D4")
+					(reference "D6")
 					(unit 1)
 				)
 			)
@@ -5321,6 +7420,396 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 158.75 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a26f7c82-b5bd-4d52-a740-9ab77b877b70")
+		(property "Reference" "#PWR019"
+			(at 158.75 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 158.75 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 158.75 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 158.75 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 158.75 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8a221054-d596-4c9c-8b45-3e0148646937")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 173.99 20.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a3eca75b-f089-4c0c-bce5-40dfd119aca5")
+		(property "Reference" "#PWR027"
+			(at 173.99 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 173.99 15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 173.99 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 173.99 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 173.99 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9cc422cb-d200-4edf-8cfa-cf8d72fc9fda")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "#PWR027")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 194.31 20.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ac4441f7-10d1-4c1c-a5ee-5ba8b5df5355")
+		(property "Reference" "#PWR035"
+			(at 194.31 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 194.31 15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 194.31 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 194.31 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ed0366c4-e2c3-400a-b0f5-7cd61120962d")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "#PWR035")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 184.15 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "aeb84a98-4540-4066-9eb9-b73e2df99b82")
+		(property "Reference" "#PWR032"
+			(at 184.15 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 184.15 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 184.15 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 184.15 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d661dd76-3d7e-4997-9a42-a4d0f80402f5")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "#PWR032")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 143.51 20.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b2705d44-fb3f-47df-a8d3-df4bbe8b20eb")
+		(property "Reference" "#PWR010"
+			(at 143.51 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 143.51 15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 143.51 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 143.51 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d490a757-3b06-4c17-b5cd-3eeef47a4c7b")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 152.4 36.83 0)
 		(unit 1)
@@ -5332,7 +7821,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b277a073-ef09-441f-862f-c4679504d81a")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR014"
 			(at 152.4 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -5392,7 +7881,89 @@
 		(instances
 			(project "m67_extender"
 				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
-					(reference "#PWR05")
+					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 168.91 24.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b7654487-95ce-45d8-96cb-1368e29aefbb")
+		(property "Reference" "C9"
+			(at 171.45 22.8599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nf"
+			(at 171.45 25.3999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 168.91 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ab5d9329-a078-4de3-9056-5317ccb35e04")
+		)
+		(pin "2"
+			(uuid "3e04ce29-10e3-4ca1-8f8d-e5c333dcbfa6")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -5410,7 +7981,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b767248d-7727-4661-a704-9892e69d0f22")
-		(property "Reference" "D7"
+		(property "Reference" "D12"
 			(at 285.75 43.1098 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5480,7 +8051,483 @@
 		(instances
 			(project "m67_extender"
 				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
-					(reference "D7")
+					(reference "D12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 158.75 24.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b85ce8fd-4420-4bae-aecd-135d08eddeb7")
+		(property "Reference" "C7"
+			(at 161.29 22.8599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nf"
+			(at 161.29 25.3999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 158.75 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 158.75 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 158.75 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2c28e0e2-04d7-42d0-8bb3-ab151a505b28")
+		)
+		(pin "2"
+			(uuid "2cdd5d8d-046f-4902-b7a7-8da36828e051")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 133.35 20.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b99ff85e-e43f-4f6f-91e6-7850a22129b6")
+		(property "Reference" "#PWR05"
+			(at 133.35 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 133.35 15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 133.35 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 133.35 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "da134f3b-ea3d-44be-a081-451e2eb7452d")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 168.91 20.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bb7f8231-0dcf-42ae-8224-d5d8005a9f43")
+		(property "Reference" "#PWR025"
+			(at 168.91 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 168.91 15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 168.91 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 168.91 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "10a10059-b9bf-4bde-b642-5359ebd051d0")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 133.35 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c029a697-c9b2-41fd-b82f-c9cd5bb5b775")
+		(property "Reference" "#PWR06"
+			(at 133.35 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 133.35 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 133.35 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 133.35 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bbd5262a-2c70-4979-96a4-aae9792e4fc0")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 158.75 20.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c07d0c9a-239c-4f1b-bccc-74874bf90d92")
+		(property "Reference" "#PWR018"
+			(at 158.75 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 158.75 15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 158.75 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 158.75 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 158.75 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bf273238-67f7-48be-a24b-4c3f172fbccc")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 133.35 24.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c5630fb0-1d3f-434f-a389-44483a4a0227")
+		(property "Reference" "C2"
+			(at 135.89 22.8599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nf"
+			(at 135.89 25.3999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 133.35 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 133.35 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 133.35 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b04e25d6-496d-47b5-9f1e-6b63dbd84219")
+		)
+		(pin "2"
+			(uuid "6e7195ac-222b-4994-a080-24e3d044a51f")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -5498,7 +8545,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c7711a96-9fb8-41cd-a305-222cb72a5b0c")
-		(property "Reference" "D3"
+		(property "Reference" "D4"
 			(at 214.63 43.1098 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5568,7 +8615,85 @@
 		(instances
 			(project "m67_extender"
 				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
-					(reference "D3")
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 153.67 20.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c9d783a2-eb8e-4d58-9d3c-903c6580893d")
+		(property "Reference" "#PWR015"
+			(at 153.67 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 153.67 15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 153.67 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 153.67 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9a67517e-bd19-41fb-bbc9-d70c3e9edfd7")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -5746,7 +8871,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d3b72346-fff8-4c81-aad7-e7eb452703af")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR023"
 			(at 166.37 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -5806,7 +8931,7 @@
 		(instances
 			(project "m67_extender"
 				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
-					(reference "#PWR06")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -5901,6 +9026,166 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Small")
+		(at 153.67 24.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e1555518-adc2-4a08-87b1-33031154e1a2")
+		(property "Reference" "C6"
+			(at 156.21 22.8599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nf"
+			(at 156.21 25.3999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 153.67 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 153.67 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2a4c3468-f316-43fb-adce-8782d1815cf4")
+		)
+		(pin "2"
+			(uuid "0c248bce-0291-46ec-bdfd-4764d8459258")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 194.31 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e180a1f9-8e93-425f-ac08-67fbec9500ea")
+		(property "Reference" "#PWR036"
+			(at 194.31 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 194.31 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 194.31 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 194.31 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8ec352c8-efaa-4b21-b108-69d97fa7e7b1")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "#PWR036")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 67.31 130.81 0)
 		(unit 1)
@@ -5975,6 +9260,248 @@
 			(project "m67_extender"
 				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
 					(reference "F7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 189.23 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ed053c4c-e4f4-47c0-9f73-28fac73de703")
+		(property "Reference" "#PWR034"
+			(at 189.23 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 189.23 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 189.23 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 189.23 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 189.23 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b6580d3b-42c0-44d5-a63d-b955db2864f7")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "#PWR034")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 143.51 24.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eedc90e2-571b-40ae-9fd0-734c1df11f14")
+		(property "Reference" "C4"
+			(at 146.05 22.8599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nf"
+			(at 146.05 25.3999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 143.51 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 143.51 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7bc0c7ad-ccd9-4ffa-bca3-e15ac166f46a")
+		)
+		(pin "2"
+			(uuid "172ccfa8-acd0-464f-92e8-20a8cdd82032")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 179.07 24.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f1b05044-a2be-41c7-aaaf-90b974cf8fdb")
+		(property "Reference" "C11"
+			(at 181.61 22.8599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nf"
+			(at 181.61 25.3999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 179.07 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 179.07 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 179.07 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "957601c7-d37d-402c-9af1-07b7c1fbcf44")
+		)
+		(pin "2"
+			(uuid "2b7d2d42-7a46-4716-9916-9f4e03d25715")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -6061,6 +9588,170 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Small")
+		(at 194.31 24.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f77227f1-501c-478d-a19a-e7126f2d0476")
+		(property "Reference" "C14"
+			(at 196.85 22.8599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10nf"
+			(at 196.85 25.3999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 194.31 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 194.31 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2fde66fa-7889-4e80-b2a1-628a58567b16")
+		)
+		(pin "2"
+			(uuid "04932361-3a41-4392-a313-95fa62259bdd")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 128.27 24.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f7cf0fb7-1f7e-430d-a4e5-f5b3b6451262")
+		(property "Reference" "C1"
+			(at 130.81 22.8599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nf"
+			(at 130.81 25.3999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 128.27 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 128.27 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b33946a5-b791-478d-91c6-364d2695307b")
+		)
+		(pin "2"
+			(uuid "9caf731b-eb24-4ae5-8d1b-42cf7da324c1")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 160.02 60.96 0)
 		(unit 1)
@@ -6072,7 +9763,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f7db7907-1ec3-4b83-9572-68e98d852a6c")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR020"
 			(at 160.02 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -6132,7 +9823,85 @@
 		(instances
 			(project "m67_extender"
 				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
-					(reference "#PWR08")
+					(reference "#PWR020")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 128.27 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fc2ac730-b531-4bd8-9bee-0e284b28aa31")
+		(property "Reference" "#PWR04"
+			(at 128.27 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 128.27 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 128.27 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 128.27 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "55c14176-840e-4dbc-bfb7-944e54318731")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -6238,7 +10007,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fe9827ac-3a37-4fd1-90fb-ddf8ccd8cf26")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR024"
 			(at 167.64 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -6298,7 +10067,89 @@
 		(instances
 			(project "m67_extender"
 				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
-					(reference "#PWR07")
+					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 184.15 24.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fffc4dae-fdb0-4f1d-b7f5-ee028a134b35")
+		(property "Reference" "C12"
+			(at 186.69 22.8599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nf"
+			(at 186.69 25.3999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 184.15 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 184.15 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "200488f6-d881-4ba2-b897-b9477a7f32fd")
+		)
+		(pin "2"
+			(uuid "bd6b906e-fc29-46a3-a8e3-41beb17cac51")
+		)
+		(instances
+			(project "m67_extender"
+				(path "/595cdb5f-7ef7-4073-93ba-c089ad8c19ec"
+					(reference "C12")
 					(unit 1)
 				)
 			)
